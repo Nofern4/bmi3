@@ -1,0 +1,13 @@
+.next/
+node_modules/
+.git/
+.env
+.vercel/
+*.bak
+*.db
+test-results/
+playwright-report/
+coverage/
+tests/
+generated/
+*.log

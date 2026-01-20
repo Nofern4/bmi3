@@ -1,0 +1,41 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - heading "BMI Tracker" [level=1] [ref=e4]:
+        - link "BMI Tracker" [ref=e5] [cursor=pointer]:
+          - /url: /
+      - navigation [ref=e6]:
+        - generic [ref=e7]:
+          - link "Login" [ref=e8] [cursor=pointer]:
+            - /url: /login
+          - link "Register" [ref=e9] [cursor=pointer]:
+            - /url: /register
+  - main [ref=e10]:
+    - generic [ref=e12]:
+      - heading "Login" [level=2] [ref=e13]
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - generic [ref=e16]: Username
+          - textbox "Enter username" [ref=e17]
+        - generic [ref=e18]:
+          - generic [ref=e19]: Password
+          - textbox "Enter password" [ref=e20]
+        - button "Login" [ref=e21]
+      - generic [ref=e22]:
+        - link "Forgot Password?" [ref=e23] [cursor=pointer]:
+          - /url: /forgot-password
+        - paragraph [ref=e24]:
+          - text: No account?
+          - link "Register" [ref=e25] [cursor=pointer]:
+            - /url: /register
+  - contentinfo [ref=e26]:
+    - generic [ref=e27]:
+      - paragraph [ref=e28]: © 2026 BMI Tracker
+      - paragraph [ref=e29]: "Student ID: 67162110549-7"
+  - button "Open Next.js Dev Tools" [ref=e35] [cursor=pointer]:
+    - img [ref=e36]
+  - alert [ref=e39]
+```
